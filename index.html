@@ -208,13 +208,7 @@ a{text-decoration:none;color:inherit}
 .footer-copy{font-size:12px;color:rgba(255,255,255,.55)}
 .footer-legal{font-size:11px;color:rgba(255,255,255,.45);max-width:500px;text-align:right;line-height:1.5}
  
-/* PROADVISOR BADGES */
-.certifications{display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px 18px;margin:0 0 24px}
-.certification{display:grid;justify-items:center;gap:6px;text-align:center;color:var(--navy);font-size:12px}
-.certification img{height:auto}
-.certification-primary{font-weight:600}
-a.certification:hover span,a.certification:focus-visible span{text-decoration:underline}
-/* MOBILE */
+/* PROADVISOR BADGE */ .hero-badges{position:absolute;right:56px;bottom:44px;z-index:2;display:flex;align-items:flex-end;gap:16px} .hero-badge{text-align:center} .hero-badge img{width:130px;height:auto;display:block;margin:0 auto 10px} .hero-badge span{display:block;font-size:13px;letter-spacing:.04em;color:rgba(255,255,255,.78)} .footer-badges{display:inline-flex;align-items:center;gap:12px} .footer-badge{display:inline-flex;align-items:center} .footer-badge img{width:56px;height:auto;display:block} @media (max-width:900px){#hero{padding-bottom:170px}.hero-badges{right:16px;bottom:16px;gap:12px} .hero-badge{text-align:right}.hero-badge img{width:100px;margin:0 0 8px auto}.hero-badge span{max-width:200px;margin-left:auto;font-size:12px}.footer-badge img{width:48px}} /* MOBILE */
 @media(max-width:900px){
   .nav-links{display:none}
   .nav-links.open{display:flex;flex-direction:column;gap:0;position:fixed;top:0;left:0;right:0;bottom:0;background:var(--navy-dk);z-index:99;padding:100px 32px 40px;align-items:flex-start}
@@ -268,7 +262,7 @@ a.certification:hover span,a.certification:focus-visible span{text-decoration:un
 </nav>
  
 <!-- HERO -->
-<section id="hero">
+<section id="hero"><div class="hero-badges"><div class="hero-badge"><img src="proadvisor-level2-badge.png" alt="QuickBooks Online Level 2 Certified ProAdvisor badge" width="130" height="130"><span>Level 2 · Certified Dec 2026</span></div><a class="hero-badge" href="https://www.credly.com/badges/49304da0-7d60-4268-8e6e-e0a5d6184070" target="_blank" rel="noopener"><img src="proadvisor-level1-badge.png" alt="QuickBooks Online Level 1 Certified ProAdvisor badge — verify on Credly" width="130" height="130"><span>Level 1 · Certified Nov 2026</span></a></div>
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
   <svg class="hero-mountain" width="600" height="400" viewBox="0 0 600 400" fill="none">
@@ -402,7 +396,7 @@ a.certification:hover span,a.certification:focus-visible span{text-decoration:un
     <div class="services-block fade-up">
       <div class="services-block-header">
         <div class="services-block-title">Monthly Bookkeeping</div>
-        <div class="services-block-sub">Recurring bookkeeping tailored to your business, backed by advanced QuickBooks Online proficiency</div>
+        <div class="services-block-sub">Recurring bookkeeping tailored to your business</div>
       </div>
       <div class="monthly-grid">
         <div class="service-card fade-up d1">
@@ -461,7 +455,7 @@ a.certification:hover span,a.certification:focus-visible span{text-decoration:un
       <div class="cleanup-card">
         <div class="cleanup-left">
           <div class="cleanup-title">Every cleanup is scoped individually.</div>
-          <p class="cleanup-body">Cleanup pricing depends on the size of the backlog, account complexity, and the overall condition of the books. We assess the cleanup during the discovery call and provide a clear flat-fee quote before any work begins. We apply advanced QuickBooks Online skills to resolve reconciliation discrepancies and correct categorization errors.</p>
+          <p class="cleanup-body">Cleanup pricing depends on the size of the backlog, account complexity, and the overall condition of the books. We assess the cleanup during the discovery call and provide a clear flat-fee quote before any work begins.</p>
           <ul class="cleanup-factors">
             <li class="cleanup-factor">Months of backlog</li>
             <li class="cleanup-factor">Number of accounts and entities</li>
@@ -585,7 +579,7 @@ a.certification:hover span,a.certification:focus-visible span{text-decoration:un
         </div>
         <div class="about-photo-accent"></div>
         <div class="about-photo-tag">
-          Melvin J. Bonner, MBA, CFP®
+          Melvin J. Bonner, MBA
           <span>Founder, Summit Business Services</span>
         </div>
       </div>
@@ -595,23 +589,13 @@ a.certification:hover span,a.certification:focus-visible span{text-decoration:un
         <div class="about-creds">
           <span class="cred-badge">MBA, Finance</span>
           <span class="cred-badge">15+ Yrs Financial Services</span>
-          <span class="cred-badge">QuickBooks Online ProAdvisor</span>
+          <span class="cred-badge">QuickBooks Online</span>
         </div>
         <blockquote class="about-quote">
           "I spent over a decade analyzing business finances before I ever touched a client's books. I know what clean financials look like — and exactly what messy ones cost."
         </blockquote>
         <p class="about-body">Summit Business Services exists because most bookkeepers can reconcile transactions. Not many can tell you what your numbers mean, where your margins are leaking, or what your financials look like to a lender or investor. That difference comes from financial training — not just bookkeeping training.</p>
-        <p class="about-body">With over 15 years in financial services and an MBA in Finance, I bring a depth of financial analysis to your books that most bookkeepers simply cannot offer. The credentials are not the service — they are the standard of thinking behind it. You get accurate records, and someone who actually understands what they mean. I hold Intuit QuickBooks Online ProAdvisor certifications at Levels 1 and 2, earning Level 1 in November 2026 and Level 2 on December 3, 2026.</p>
-        <div class="certifications" role="group" aria-label="Melvin Bonner’s Intuit QuickBooks Online certifications">
-          <div class="certification certification-primary">
-            <img src="proadvisor-level2-badge.png" alt="Intuit QuickBooks Level 2 Certified ProAdvisor badge" width="112" height="112">
-            <span>Level 2 certified</span>
-          </div>
-          <a class="certification" href="https://www.credly.com/badges/49304da0-7d60-4268-8e6e-e0a5d6184070" target="_blank" rel="noopener">
-            <img src="proadvisor-level1-badge.png" alt="Intuit QuickBooks Level 1 Certified ProAdvisor badge" width="112" height="112">
-            <span>Verify Level 1 on Credly</span>
-          </a>
-        </div>
+        <p class="about-body">With over 15 years in financial services and an MBA in Finance, I bring a depth of financial analysis to your books that most bookkeepers simply cannot offer. The credentials are not the service — they are the standard of thinking behind it. You get accurate records, and someone who actually understands what they mean. I am a QuickBooks Online Level 1 Certified ProAdvisor, certified in November 2026.</p>
         <a href="https://calendly.com/melvin-summitbizservices/30min" target="_blank" class="btn-primary" style="margin-top:16px;display:inline-flex">
           Book a Free 30-Minute Discovery Call
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -643,7 +627,7 @@ a.certification:hover span,a.certification:focus-visible span{text-decoration:un
 <footer id="footer">
   <div class="container">
     <div class="footer-inner">
-      <div class="footer-logo"><img src="logo.png" alt="Summit Business Services"></div>
+      <div class="footer-logo"><img src="logo.png" alt="Summit Business Services"></div> <div class="footer-badges"><div class="footer-badge"><img src="proadvisor-level2-badge.png" alt="QuickBooks Online Level 2 Certified ProAdvisor badge" width="56" height="56"></div><a class="footer-badge" href="https://www.credly.com/badges/49304da0-7d60-4268-8e6e-e0a5d6184070" target="_blank" rel="noopener"><img src="proadvisor-level1-badge.png" alt="QuickBooks Online Level 1 Certified ProAdvisor badge — verify on Credly" width="56" height="56"></a></div>
       <ul class="footer-links">
         <li><a href="#pain">Why It Matters</a></li>
         <li><a href="#process">How It Works</a></li>
